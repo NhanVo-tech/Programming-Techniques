@@ -1,0 +1,54 @@
+{
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe build active file",
+            "command": "C:\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}\\initial_v1\\main.cpp",
+                "${workspaceFolder}\\initial_v1\\dragon.cpp",
+                "-o",
+                "${workspaceFolder}\\initial_v1\\main.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\initial_v1"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Task to build and debug dragon.cpp with main.cpp"
+        },
+        {
+            "type": "cppbuild", 
+            "label": "C/C++: g++.exe debug build",
+            "command": "C:\\mingw64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-O0",
+                "-std=c++17",
+                "-DDEBUG",
+                "${workspaceFolder}\\initial_v1\\main.cpp",
+                "${workspaceFolder}\\initial_v1\\dragon.cpp",
+                "-o",
+                "${workspaceFolder}\\initial_v1\\main_debug.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\initial_v1"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Debug build with no optimization for better debugging"
+        }
+    ],
+    "version": "2.0.0"
+}
